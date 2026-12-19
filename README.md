@@ -25,6 +25,7 @@ CloudPulse provides automated HTTP health probing, consecutive-failure-based sta
 ## 3. Tech Stack
 
 ### Backend
+
 - Node.js 22
 - Express 5
 - MongoDB
@@ -35,6 +36,7 @@ CloudPulse provides automated HTTP health probing, consecutive-failure-based sta
 - `node-cron`
 
 ### Frontend
+
 - React 19
 - Vite 6
 - Tailwind CSS 4
@@ -43,6 +45,7 @@ CloudPulse provides automated HTTP health probing, consecutive-failure-based sta
 - Lucide React
 
 ### Testing
+
 - Jest
 - Supertest
 - `mongodb-memory-server`
@@ -74,6 +77,11 @@ cloudpulse/
 │   ├── tests/
 │   └── package.json
 │
+├── screenshots/
+│   ├── dashboard_healthy.png
+│   ├── download_failure.png
+│   └── incident_resolved.png
+│
 ├── README.md
 ├── SETUP.md
 └── .gitignore
@@ -91,8 +99,8 @@ cloudpulse/
 ### Clone the Repository
 
 ```bash
-git clone <YOUR_GITHUB_REPOSITORY_URL>
-cd cloudpulse
+git clone https://github.com/notanintellectual/CloudPulse.git
+cd CloudPulse
 ```
 
 ### Backend Setup
@@ -303,15 +311,17 @@ Gained an understanding of the existing application architecture and identified 
 
 ## 11. Screenshots and Demo
 
-Screenshots demonstrating the application's functionality will be included in this section.
+### Healthy Dashboard
 
-Recommended screenshots:
+![Healthy Dashboard](screenshots/dashboard_healthy.png)
 
-1. Dashboard showing monitor health and analytics.
-2. Dashboard showing a simulated failure.
-3. Monitor detail page showing latency information.
-4. Incidents page showing a resolved incident and its post-mortem note.
-5. Simulator controls showing the available response modes.
+### Simulated Failure
+
+![Failure Dashboard](screenshots/download_failure.png)
+
+### Resolved Incident
+
+![Resolved Incident](screenshots/incident_resolved.png)
 
 ## 12. Conclusion
 
@@ -321,7 +331,9 @@ The built-in simulator makes it possible to demonstrate the monitoring and incid
 
 ---
 
-**Project:** CloudPulse — API Health Monitor & Incident Tracker  
-**Stack:** MongoDB, Express, React, Node.js  
+**Project:** CloudPulse — API Health Monitor & Incident Tracker
+
+**Stack:** MongoDB, Express, React, Node.js
+
 **Purpose:** API monitoring, incident management and observability
 
